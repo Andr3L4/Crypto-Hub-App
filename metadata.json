@@ -1,0 +1,5 @@
+{
+  "name": "Rastreador de Criptomoedas Meme",
+  "description": "Uma aplicação web interativa e fluida para rastrear os preços de criptomoedas meme em tempo real, com indicadores visuais de subida e descida de valor.",
+  "requestFramePermissions": []
+}
